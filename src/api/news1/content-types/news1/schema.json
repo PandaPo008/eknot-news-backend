@@ -1,0 +1,81 @@
+{
+  "kind": "collectionType",
+  "collectionName": "news",
+  "info": {
+    "singularName": "news1",
+    "pluralName": "news",
+    "displayName": "News"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "content": {
+      "type": "blocks",
+      "required": true
+    },
+    "source": {
+      "type": "string"
+    },
+    "sourceUrl": {
+      "type": "string"
+    },
+    "category": {
+      "type": "enumeration",
+      "enum": [
+        "water",
+        "electricity",
+        "heating",
+        "fire",
+        "accident",
+        "housing",
+        "repair",
+        "improvement",
+        "other"
+      ]
+    },
+    "newsStatus": {
+      "type": "enumeration",
+      "enum": [
+        "review",
+        "approved",
+        "rejected"
+      ]
+    },
+    "aiProcessed": {
+      "type": "boolean",
+      "default": false
+    },
+    "originalTitle": {
+      "type": "string"
+    },
+    "originalContent": {
+      "type": "text"
+    },
+    "aiTitle": {
+      "type": "string"
+    },
+    "aiContent": {
+      "type": "blocks"
+    },
+    "publicationMode": {
+      "type": "enumeration",
+      "enum": [
+        "original",
+        "ai",
+        "manual"
+      ]
+    },
+    "district": {
+      "type": "string"
+    },
+    "aiScore": {
+      "type": "integer"
+    }
+  }
+}
